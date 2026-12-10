@@ -5313,20 +5313,6 @@
 			}
 		},
 		{
-			"id": "45872d53-37e0-419f-893f-9f4b0eebe670",
-			"name": "Get a Calcified acorn",
-			"shortName": "CalcifiedAcorn",
-			"tip": "Obtained by spending termites through Wyrm Agility Course",
-			"wikiLink": "https://oldschool.runescape.wiki/w/Colossal_Wyrm_Agility_Course",
-			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Calcified_acorn_detail.png/320px-Calcified_acorn_detail.png",
-			"displayItemId": 30042,
-			"verification": {
-				"method": "collection-log",
-				"itemIds": [ 30042 ],
-				"count": 1
-			}
-		},
-		{
 			"id": "fcc52f83-75ce-42fd-b62f-6d56c3879f5c",
 			"name": "Get 1 Alchemist outfit piece",
 			"shortName": "AlchemistPiece",
@@ -5495,19 +5481,30 @@
 			}
 		},
 		{
-			"id": "4e1c007c-8d85-4ddf-b2f8-fc8f80b7f22f",
-			"name": "Get a Wyrm/Brimhaven graceful recolor",
-			"shortName": "Grace Recolour",
-			"tip": "You must recolor your existing graceful, whichever graceful you want to keep do that color last.",
+			"id": "28d47d02-bffe-4227-ac7c-ab9b24d75bb0",
+			"name": "Get the Brimhaven graceful recolor",
+			"shortName": "Brim Graceful",
+			"tip": "Obtained through Brimhaven Agility Arena. Be sure to buy another set of Graceful if you want to keep previously acquired recolour sets.",
 			"wikiLink": "https://oldschool.runescape.wiki/w/Graceful_outfit",
 			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Graceful_crafting_kit_detail.png/320px-Graceful_crafting_kit_detail.png",
 			"displayItemId": 30044,
 			"verification": {
 				"method": "collection-log",
-				"itemIds": [
-					21061, 21064, 21067, 21070, 21073, 21076, 30045, 30048, 30051, 30054, 30057,
-					30060
-				],
+				"itemIds": [ 21061, 21064, 21067, 21070, 21073, 21076 ],
+				"count": 6
+			}
+		},
+		{
+			"id": "fa55995a-f28a-4301-b30f-cabac83694cb",
+			"name": "Get the Colossal Wyrm graceful recolor",
+			"shortName": "Wyrm Graceful",
+			"tip": "Obtained through Colossal Wyrm Agility Course. Be sure to buy another set of Graceful if you want to keep previously acquired recolour sets.",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Graceful_outfit",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Graceful_crafting_kit_detail.png/320px-Graceful_crafting_kit_detail.png",
+			"displayItemId": 30044,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 30045, 30048, 30051, 30054, 30057, 30060 ],
 				"count": 6
 			}
 		},
@@ -9387,20 +9384,17 @@
 			}
 		},
 		{
-			"id": "29bcf213-8476-4f13-a8b0-642115b866a9",
-			"name": "Get a Wyrm/Brimhaven graceful recolor",
-			"shortName": "Grace Recolour",
-			"tip": "Obtained through Brimhaven agility course or Wyrm agility course. Taskers have to replace their current graceful for the 2nd task, so the set you like the most should be grinded last.",
-			"wikiLink": "https://oldschool.runescape.wiki/w/Graceful_outfit",
-			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Graceful_crafting_kit_detail.png/320px-Graceful_crafting_kit_detail.png",
-			"displayItemId": 30044,
+			"id": "45872d53-37e0-419f-893f-9f4b0eebe670",
+			"name": "Get a Calcified acorn",
+			"shortName": "CalcifiedAcorn",
+			"tip": "Obtained by spending termites through Wyrm Agility Course",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Colossal_Wyrm_Agility_Course",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Calcified_acorn_detail.png/320px-Calcified_acorn_detail.png",
+			"displayItemId": 30042,
 			"verification": {
 				"method": "collection-log",
-				"itemIds": [
-					21061, 21064, 21067, 21070, 21073, 21076, 30045, 30048, 30051, 30054, 30057,
-					30060
-				],
-				"count": 12
+				"itemIds": [ 30042 ],
+				"count": 1
 			}
 		},
 		{
@@ -9750,6 +9744,62 @@
 			"verification": {
 				"method": "collection-log",
 				"itemIds": [ 34669 ],
+				"count": 1
+			}
+		},
+		{
+			"id": "4df8e6b0-6b62-4444-829d-63f3c329f4b7",
+			"name": "Get 1 unique from the Prison of Ræun",
+			"shortName": "Ræunning Laps",
+			"tip": "Unlocked after The Graveyard quest. Bring a lockpick to loot the chest!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Prison_of_R%C3%A6un",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Sunken_treasure_detail.png/320px-Sunken_treasure_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35027, 35029, 35033 ],
+				"count": 1
+			}
+		},
+		{
+			"id": "eafcf2c2-fd0c-4e7b-94a1-a9fa9581e21f",
+			"name": "Get 1 unique from the Prison of Ræun",
+			"shortName": "Ræunning Laps",
+			"tip": "Unlocked after The Graveyard quest. Bring a lockpick to loot the chest!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Prison_of_R%C3%A6un",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Sunken_treasure_detail.png/320px-Sunken_treasure_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35027, 35029, 35033 ],
+				"count": 2
+			}
+		},
+		{
+			"id": "a51a4727-bf66-4f2f-af3e-dc0b35b5129e",
+			"name": "Get 1 unique from the Prison of Ræun",
+			"shortName": "Ræunning Laps",
+			"tip": "Unlocked after The Graveyard quest. Bring a lockpick to loot the chest!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Prison_of_R%C3%A6un",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Sunken_treasure_detail.png/320px-Sunken_treasure_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35027, 35029, 35033 ],
+				"count": 3
+			}
+		},
+		{
+			"id": "ec07341a-7852-43ac-93cc-5b22911d9be1",
+			"name": "Get the Ghostly sail fabric ",
+			"shortName": "Ghostly sail",
+			"tip": "Guaranteed loot from the secret chest in the Prison of Ræun wearing a Ring of Visibility. Desert Treasure time!",
+			"wikiLink": "https://oldschool.runescape.wiki/w/Ghostly_sail_fabric",
+			"imageLink": "https://oldschool.runescape.wiki/images/thumb/Ghostly_sail_fabric_detail.png/320px-Ghostly_sail_fabric_detail.png",
+			"displayItemId": 35033,
+			"verification": {
+				"method": "collection-log",
+				"itemIds": [ 35031 ],
 				"count": 1
 			}
 		}
